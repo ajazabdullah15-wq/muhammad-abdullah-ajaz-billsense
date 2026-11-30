@@ -1,0 +1,12 @@
+{
+  "name": "muhammad-abdullah-ajaz-billsense",
+  "version": "0.1.0",
+  "description": "LHPK6017 Computing Project (Sprint 0): BillSense - Household Utility Tracker, Bill Predictor, and Carbon Savings Analyser",
+  "main": "src/forecastEngine.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node --test tests/forecastEngine.test.js"
+  },
+  "author": "Muhammad Abdullah Ajaz <ajazabdullah15@gmail.com>",
+  "license": "MIT"
+}
