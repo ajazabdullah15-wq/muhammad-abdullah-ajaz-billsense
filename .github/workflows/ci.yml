@@ -1,0 +1,28 @@
+name: BillSense CI — Automated Tests, Coverage & Benchmark
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run all 21 automated tests via npm test
+        run: npm test
+
+      - name: Generate backend code coverage report
+        run: npm run test:coverage
+
+      - name: Run synthetic multi-scenario forecasting benchmark
+        run: npm run benchmark

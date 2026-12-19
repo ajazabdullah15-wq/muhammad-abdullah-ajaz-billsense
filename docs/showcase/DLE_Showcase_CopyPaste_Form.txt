@@ -1,0 +1,32 @@
+================================================================================
+LHPK 6017 COMPUTING PROJECT — DLE SHOWCASE SUBMISSION (COPY-PASTE FORM)
+================================================================================
+Student Name:        Muhammad Abdullah Ajaz
+Student ID:          70206685
+Email:               ajazabdullah15@gmail.com
+Programme:           BSc (Hons) Computer Science
+Primary Supervisor:  Neha Ijaz (Module Leader)
+Co-Supervisor:       Muhammad Zafar Iqbal
+GitHub Repository:   https://github.com/ajazabdullah15-wq/muhammad-abdullah-ajaz-billsense
+================================================================================
+
+1. PROJECT TITLE (Copy & Paste into DLE):
+--------------------------------------------------------------------------------
+BillSense: Intelligent Household Utility Tracker, Bill Predictor, and Carbon Savings Analyser
+
+
+2. PROJECT DESCRIPTION / VISION (Copy & Paste into DLE):
+--------------------------------------------------------------------------------
+Urban households struggle to control rising monthly electricity and gas bills because meter usage is rarely monitored mid-cycle and standard utility statements arrive only after consumption has already crossed expensive progressive tariff slabs. BillSense is a privacy-first, web-based household utility tracker and bill predictor designed for everyday families and students living in shared accommodation. Users log electricity and gas meter readings—either manually or via optional client-side browser photo OCR (Tesseract.js, where images never leave the user's device)—and immediately view their projected end-of-month bill under configurable progressive tariff slabs, daily burn-rate trends, and proactive early warnings before crossing into a higher pricing tier. Beyond standard CRUD record storage, BillSense compares each household against anonymised peer averages for similar household sizes (1–2, 3–4, or 5+ occupants) without storing home addresses or meter serial numbers, and quantifies concrete monthly savings in both money (PKR/GBP) and kilograms of CO2.
+
+
+3. KEYWORDS (Copy & Paste into DLE):
+--------------------------------------------------------------------------------
+Household Utility Tracking, Bill Forecasting, Progressive Tariff Modelling, Optical Character Recognition (OCR), Anonymised Peer Benchmarking, Carbon Savings, Web Application, Agile Software Engineering
+
+
+4. FILES TO ATTACH ON DLE SHOWCASE SUBMISSION LINK (Verified < 2 MB, Landscape):
+--------------------------------------------------------------------------------
+- Main Poster File:     70206685.jpg            (3840 x 2160 px 4K Landscape JPG | 1,516 KB / 1.48 MB < 2 MB)
+- Thumbnail File:       70206685_thumbnail.jpg  (960 x 540 px HD Landscape JPG   | 168.5 KB < 2 MB)
+================================================================================

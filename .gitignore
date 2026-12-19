@@ -5,3 +5,12 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local DLE submission archive & temporary render caches
+LHPK6017_Semester1_Showcase_DLE_Submission_70206685.zip
+LHPK6017_Semester1_Showcase_DLE_Submission_70206685/
+scripts/_edgeprof*/
+scripts/_pdf_imgs/
+scripts/_tmp_*.html
+scripts/_standup_pdf.html
+scripts/_init_pdf.html
